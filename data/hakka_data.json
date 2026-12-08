@@ -1,0 +1,1069 @@
+{
+  "dictionary": [
+    {
+      "id": 1,
+      "hakka": "亻厓",
+      "meaning": "我",
+      "sixian": "ngaiˇ",
+      "haileu": "ngoiˇ",
+      "ai_pronunciation": "ngai",
+      "category": "日常問候",
+      "tip": "鼻音先行，韻尾短收。"
+    },
+    {
+      "id": 2,
+      "hakka": "你",
+      "meaning": "你",
+      "sixian": "ngiˇ",
+      "haileu": "ngiˋ",
+      "ai_pronunciation": "nghi",
+      "category": "日常問候",
+      "tip": "舌面鼻音起頭。"
+    },
+    {
+      "id": 3,
+      "hakka": "佢",
+      "meaning": "他／她",
+      "sixian": "giˇ",
+      "haileu": "giˋ",
+      "ai_pronunciation": "ghi",
+      "category": "日常問候",
+      "tip": "起音短而清楚。"
+    },
+    {
+      "id": 4,
+      "hakka": "𠊎好",
+      "meaning": "你好",
+      "sixian": "ngaiˇ hoˋ",
+      "haileu": "ngoiˇ hoˋ",
+      "ai_pronunciation": "ngai ho",
+      "category": "日常問候",
+      "tip": "前字鼻音，後字下行。"
+    },
+    {
+      "id": 5,
+      "hakka": "承蒙你",
+      "meaning": "謝謝你",
+      "sixian": "shin mung ngiˇ",
+      "haileu": "shin mung ngiˋ",
+      "ai_pronunciation": "sin mung nghi",
+      "category": "日常問候",
+      "tip": "兩字連讀平順。"
+    },
+    {
+      "id": 6,
+      "hakka": "食飯",
+      "meaning": "吃飯",
+      "sixian": "siid fan",
+      "haileu": "shid fan",
+      "ai_pronunciation": "siit fan",
+      "category": "日常生活",
+      "tip": "食字收短促塞音。"
+    },
+    {
+      "id": 7,
+      "hakka": "食飽吂",
+      "meaning": "吃飽了嗎",
+      "sixian": "siid bauˋ mangˇ",
+      "haileu": "shid bauˋ mangˋ",
+      "ai_pronunciation": "siit bao mang",
+      "category": "日常生活",
+      "tip": "句尾保留問意。"
+    },
+    {
+      "id": 8,
+      "hakka": "好食",
+      "meaning": "好吃",
+      "sixian": "hoˋ siid",
+      "haileu": "hoˋ shid",
+      "ai_pronunciation": "ho sit",
+      "category": "日常生活",
+      "tip": "食字收短。"
+    },
+    {
+      "id": 9,
+      "hakka": "食茶",
+      "meaning": "喝茶",
+      "sixian": "siid ca",
+      "haileu": "shid ca",
+      "ai_pronunciation": "sit cha",
+      "category": "日常生活",
+      "tip": "茶字送氣清晰。"
+    },
+    {
+      "id": 10,
+      "hakka": "茶",
+      "meaning": "茶",
+      "sixian": "ca",
+      "haileu": "ca",
+      "ai_pronunciation": "cha",
+      "category": "日常生活",
+      "tip": "舌尖送氣。"
+    },
+    {
+      "id": 11,
+      "hakka": "水",
+      "meaning": "水",
+      "sixian": "suiˋ",
+      "haileu": "shuiˋ",
+      "ai_pronunciation": "sui",
+      "category": "日常生活",
+      "tip": "圓唇滑向尾音。"
+    },
+    {
+      "id": 12,
+      "hakka": "日頭",
+      "meaning": "太陽",
+      "sixian": "ngid teu",
+      "haileu": "ngid teu",
+      "ai_pronunciation": "ngit teo",
+      "category": "自然風景",
+      "tip": "日字尾音短促。"
+    },
+    {
+      "id": 13,
+      "hakka": "月光",
+      "meaning": "月光",
+      "sixian": "ngied gong",
+      "haileu": "ngied gong",
+      "ai_pronunciation": "ngiet gong",
+      "category": "自然風景",
+      "tip": "月字尾音輕收。"
+    },
+    {
+      "id": 14,
+      "hakka": "天光",
+      "meaning": "天亮",
+      "sixian": "tienˊ gong",
+      "haileu": "tienˋ gong",
+      "ai_pronunciation": "tien gong",
+      "category": "自然風景",
+      "tip": "兩字連得明亮。"
+    },
+    {
+      "id": 15,
+      "hakka": "落雨",
+      "meaning": "下雨",
+      "sixian": "logˋ iˋ",
+      "haileu": "logˋ iˋ",
+      "ai_pronunciation": "lok i",
+      "category": "自然風景",
+      "tip": "落字輕收。"
+    },
+    {
+      "id": 16,
+      "hakka": "風搓",
+      "meaning": "颱風",
+      "sixian": "fung coˊ",
+      "haileu": "fung coˋ",
+      "ai_pronunciation": "fung cho",
+      "category": "自然風景",
+      "tip": "風字鼻音清楚。"
+    },
+    {
+      "id": 17,
+      "hakka": "花",
+      "meaning": "花",
+      "sixian": "faˊ",
+      "haileu": "faˋ",
+      "ai_pronunciation": "fa",
+      "category": "在地文化",
+      "tip": "開口音自然延長。"
+    },
+    {
+      "id": 18,
+      "hakka": "桐花",
+      "meaning": "桐花",
+      "sixian": "tung faˊ",
+      "haileu": "tung faˋ",
+      "ai_pronunciation": "tung fa",
+      "category": "在地文化",
+      "tip": "桐字鼻尾明確。"
+    },
+    {
+      "id": 19,
+      "hakka": "山歌",
+      "meaning": "山歌",
+      "sixian": "sanˊ goˊ",
+      "haileu": "sanˋ goˋ",
+      "ai_pronunciation": "san go",
+      "category": "在地文化",
+      "tip": "兩字可拉長歌唱。"
+    },
+    {
+      "id": 20,
+      "hakka": "大湖草莓",
+      "meaning": "大湖草莓",
+      "sixian": "tai fuˇ coˋ moiˇ",
+      "haileu": "tai fuˋ coˋ moiˋ",
+      "ai_pronunciation": "tai fu cho moi",
+      "category": "在地文化",
+      "tip": "地名可分節慢唱。"
+    },
+    {
+      "id": 21,
+      "hakka": "苗栗",
+      "meaning": "苗栗",
+      "sixian": "meuˇ liid",
+      "haileu": "meuˋ lid",
+      "ai_pronunciation": "meu lit",
+      "category": "在地文化",
+      "tip": "栗字收短。"
+    },
+    {
+      "id": 22,
+      "hakka": "客家",
+      "meaning": "客家",
+      "sixian": "hag gaˊ",
+      "haileu": "hag gaˋ",
+      "ai_pronunciation": "hak ga",
+      "category": "在地文化",
+      "tip": "客字末尾短促。"
+    },
+    {
+      "id": 23,
+      "hakka": "屋下",
+      "meaning": "家裡",
+      "sixian": "vug haˊ",
+      "haileu": "vug haˋ",
+      "ai_pronunciation": "vuk ha",
+      "category": "在地文化",
+      "tip": "屋字短收。"
+    },
+    {
+      "id": 24,
+      "hakka": "老屋",
+      "meaning": "老房子",
+      "sixian": "loˋ vug",
+      "haileu": "loˋ vug",
+      "ai_pronunciation": "lo vuk",
+      "category": "在地文化",
+      "tip": "句尾可留韻。"
+    },
+    {
+      "id": 25,
+      "hakka": "轉屋下",
+      "meaning": "回家",
+      "sixian": "zonˋ vug haˊ",
+      "haileu": "zonˋ vug haˋ",
+      "ai_pronunciation": "zon vuk ha",
+      "category": "在地文化",
+      "tip": "轉字落點清楚。"
+    },
+    {
+      "id": 26,
+      "hakka": "心肝",
+      "meaning": "心肝／心上人",
+      "sixian": "sim gonˊ",
+      "haileu": "sim gonˋ",
+      "ai_pronunciation": "sim gon",
+      "category": "情感抒發",
+      "tip": "鼻韻連接自然。"
+    },
+    {
+      "id": 27,
+      "hakka": "想你",
+      "meaning": "想你",
+      "sixian": "siongˋ ngiˇ",
+      "haileu": "siongˋ ngiˋ",
+      "ai_pronunciation": "siong nghi",
+      "category": "情感抒發",
+      "tip": "想字稍拉長。"
+    },
+    {
+      "id": 28,
+      "hakka": "毋使驚",
+      "meaning": "不用怕",
+      "sixian": "mˇ siiˋ giangˊ",
+      "haileu": "mˋ siiˋ giangˋ",
+      "ai_pronunciation": "m sii giang",
+      "category": "情感抒發",
+      "tip": "毋字輕，驚字穩住。"
+    },
+    {
+      "id": 29,
+      "hakka": "心事",
+      "meaning": "心事",
+      "sixian": "sim sii",
+      "haileu": "sim sii",
+      "ai_pronunciation": "sim si",
+      "category": "情感抒發",
+      "tip": "兩字平順。"
+    },
+    {
+      "id": 30,
+      "hakka": "等一下",
+      "meaning": "等一下",
+      "sixian": "denˋ id ha",
+      "haileu": "denˋ id ha",
+      "ai_pronunciation": "den it ha",
+      "category": "日常生活",
+      "tip": "一下連讀輕快。"
+    },
+    {
+      "id": 31,
+      "hakka": "仰般",
+      "meaning": "怎麼",
+      "sixian": "ngiongˋ banˊ",
+      "haileu": "ngiongˋ banˋ",
+      "ai_pronunciation": "ngiong ban",
+      "category": "流行俚語",
+      "tip": "問句語氣自然上揚。"
+    },
+    {
+      "id": 32,
+      "hakka": "恁仔細",
+      "meaning": "謝謝／有心",
+      "sixian": "anˋ eˋ se",
+      "haileu": "anˋ eˋ se",
+      "ai_pronunciation": "an e se",
+      "category": "日常問候",
+      "tip": "慢速分三拍。"
+    },
+    {
+      "id": 33,
+      "hakka": "毋好",
+      "meaning": "不要／不好",
+      "sixian": "mˇ hoˋ",
+      "haileu": "mˋ hoˋ",
+      "ai_pronunciation": "m ho",
+      "category": "日常生活",
+      "tip": "毋輕讀。"
+    },
+    {
+      "id": 34,
+      "hakka": "當靚",
+      "meaning": "很漂亮",
+      "sixian": "dongˊ ziang",
+      "haileu": "dongˋ ziang",
+      "ai_pronunciation": "dong ziang",
+      "category": "流行俚語",
+      "tip": "靚字尾音收緊。"
+    },
+    {
+      "id": 35,
+      "hakka": "鬧熱",
+      "meaning": "熱鬧",
+      "sixian": "nauˋ ngied",
+      "haileu": "nauˋ ngied",
+      "ai_pronunciation": "nau ngiet",
+      "category": "流行俚語",
+      "tip": "可用活潑節奏。"
+    },
+    {
+      "id": 36,
+      "hakka": "搞笑",
+      "meaning": "搞笑",
+      "sixian": "gauˋ seu",
+      "haileu": "gauˋ seu",
+      "ai_pronunciation": "gao seu",
+      "category": "流行俚語",
+      "tip": "笑字延尾。"
+    },
+    {
+      "id": 37,
+      "hakka": "打嘴鼓",
+      "meaning": "聊天說笑",
+      "sixian": "daˋ zoiˋ guˋ",
+      "haileu": "daˋ zoiˋ guˋ",
+      "ai_pronunciation": "da zoi gu",
+      "category": "流行俚語",
+      "tip": "三字均勻切分。"
+    },
+    {
+      "id": 38,
+      "hakka": "毋驚",
+      "meaning": "不怕",
+      "sixian": "mˇ giangˊ",
+      "haileu": "mˋ giangˋ",
+      "ai_pronunciation": "m giang",
+      "category": "情感抒發",
+      "tip": "堅定落在驚字。"
+    },
+    {
+      "id": 39,
+      "hakka": "日仔",
+      "meaning": "日子",
+      "sixian": "ngid eˋ",
+      "haileu": "ngid eˋ",
+      "ai_pronunciation": "ngit e",
+      "category": "情感抒發",
+      "tip": "日字短收。"
+    },
+    {
+      "id": 40,
+      "hakka": "唱山歌",
+      "meaning": "唱山歌",
+      "sixian": "congˋ sanˊ goˊ",
+      "haileu": "congˋ sanˋ goˋ",
+      "ai_pronunciation": "chong san go",
+      "category": "在地文化",
+      "tip": "可拉長歌字。"
+    },
+    {
+      "id": 41,
+      "hakka": "行路",
+      "meaning": "走路",
+      "sixian": "hang lu",
+      "haileu": "hang lu",
+      "ai_pronunciation": "hang lu",
+      "category": "日常生活",
+      "tip": "兩字流暢連讀。"
+    },
+    {
+      "id": 42,
+      "hakka": "好久",
+      "meaning": "很久",
+      "sixian": "hoˋ giuˋ",
+      "haileu": "hoˋ giuˋ",
+      "ai_pronunciation": "ho giu",
+      "category": "情感抒發",
+      "tip": "尾韻可留白。"
+    },
+    {
+      "id": 43,
+      "hakka": "毋好意思",
+      "meaning": "不好意思",
+      "sixian": "mˇ hoˋ i sii",
+      "haileu": "mˋ hoˋ i sii",
+      "ai_pronunciation": "m ho i si",
+      "category": "日常問候",
+      "tip": "分成四拍練習。"
+    },
+    {
+      "id": 44,
+      "hakka": "食飽",
+      "meaning": "吃飽",
+      "sixian": "siid bauˋ",
+      "haileu": "shid bauˋ",
+      "ai_pronunciation": "siit bao",
+      "category": "日常生活",
+      "tip": "食字止音。"
+    }
+  ],
+  "transliteration_rules": [
+    {
+      "source": "ng",
+      "target": "ng",
+      "note": "保持鼻音起頭"
+    },
+    {
+      "source": "ngai",
+      "target": "ngai",
+      "note": "ngai 近似提示"
+    },
+    {
+      "source": "ngi",
+      "target": "nghi",
+      "note": "加入 h 提示氣音"
+    },
+    {
+      "source": "ch",
+      "target": "ch",
+      "note": "送氣擦音提示"
+    },
+    {
+      "source": "sh",
+      "target": "s",
+      "note": "避免英文 sh 過重"
+    },
+    {
+      "source": "zh",
+      "target": "j",
+      "note": "以 j 提示濁塞擦"
+    },
+    {
+      "source": "ṳ",
+      "target": "u",
+      "note": "以 u 近似呈現特殊元音"
+    },
+    {
+      "source": "ii",
+      "target": "i",
+      "note": "延長 i 韻"
+    },
+    {
+      "source": "id",
+      "target": "it",
+      "note": "以 t 提示短促塞尾"
+    },
+    {
+      "source": "ied",
+      "target": "iet",
+      "note": "以 t 提示入聲尾"
+    },
+    {
+      "source": "ag",
+      "target": "ak",
+      "note": "以 k 提示短塞尾"
+    },
+    {
+      "source": "ab",
+      "target": "ap",
+      "note": "以 p 提示短塞尾"
+    },
+    {
+      "source": "ad",
+      "target": "at",
+      "note": "以 t 提示短塞尾"
+    },
+    {
+      "source": "ˊ",
+      "target": "",
+      "note": "調值符號可省略以利唱詞"
+    },
+    {
+      "source": "ˇ",
+      "target": "",
+      "note": "調值符號可省略以利唱詞"
+    },
+    {
+      "source": "ˋ",
+      "target": "",
+      "note": "調值符號可省略以利唱詞"
+    },
+    {
+      "source": "eu",
+      "target": "eo",
+      "note": "英語模型韻母近似提示"
+    },
+    {
+      "source": "oi",
+      "target": "oi",
+      "note": "保留雙元音唱讀"
+    }
+  ],
+  "templates": [
+    {
+      "id": 1,
+      "title": "山城未眠",
+      "theme": "家鄉記憶與地方風情",
+      "style": "客語饒舌 (Hakka Hip-Hop / Boom Bap)",
+      "language": "客華雙語（客語副歌 + 華語主歌）",
+      "bpm": 92,
+      "key": "A minor",
+      "description": "家鄉記憶與地方風情的「山城未眠」意象，將熟悉的客庄聲景寫成可唱的副歌。",
+      "music_tags": "Boom bap, Hakka rap, warm electric guitar, intimate male vocal",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            {
+              "han": "山城个風 吹過老街",
+              "pinyin": "sanˊ sang ge fungˊ choi go loˋ gie",
+              "ai": "san sang ge fung choi go lo gie"
+            },
+            {
+              "han": "亻厓兜个夢 還在發芽",
+              "pinyin": "ngaiˇ deu ge mungˋ han coi bod ngaˇ",
+              "ai": "ngai deu ge mung han coi bot nga"
+            }
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            {
+              "han": "月光照入 細細窗花",
+              "pinyin": "ngied gong jeu ngib se se congˊ faˊ",
+              "ai": "ngiet gong jeu ngip se se chong fa"
+            },
+            {
+              "han": "你講毋使驚 𠊎就轉屋下",
+              "pinyin": "ngiˇ gong mˇ siiˋ giangˊ ngaiˇ qiu zonˋ vug haˊ",
+              "ai": "nghi gong m sii giang ngai qiu zon vuk ha"
+            }
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            {
+              "han": "唱一首山歌 送分故鄉",
+              "pinyin": "congˋ id suˋ sanˊ goˊ sungˋ bun guˋ hiongˊ",
+              "ai": "chong it su san go sung bun gu hiong"
+            },
+            {
+              "han": "桐花落个時節 𠊎會轉來",
+              "pinyin": "tung faˊ logˋ ge siid jied ngaiˇ voi zonˋ loiˇ",
+              "ai": "tung fa lok ge sit jiet ngai voi zon loi"
+            }
+          ]
+        }
+      ],
+      "rhyme_hints": [
+        "光 gongˊ",
+        "鄉 hiongˊ",
+        "香 hiongˊ",
+        "長 chongˇ"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "月台等風",
+      "theme": "都市漂泊與深夜獨白",
+      "style": "Lo-Fi 抒情民謠",
+      "language": "純客語",
+      "bpm": 76,
+      "key": "D minor",
+      "description": "都市漂泊與深夜獨白的「月台等風」意象，將熟悉的客庄聲景寫成可唱的副歌。",
+      "music_tags": "Chill lo-fi beat, acoustic guitar, soft Hakka vocal",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            {
+              "han": "山城个風 吹過老街",
+              "pinyin": "sanˊ sang ge fungˊ choi go loˋ gie",
+              "ai": "san sang ge fung choi go lo gie"
+            },
+            {
+              "han": "亻厓兜个夢 還在發芽",
+              "pinyin": "ngaiˇ deu ge mungˋ han coi bod ngaˇ",
+              "ai": "ngai deu ge mung han coi bot nga"
+            }
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            {
+              "han": "月光照入 細細窗花",
+              "pinyin": "ngied gong jeu ngib se se congˊ faˊ",
+              "ai": "ngiet gong jeu ngip se se chong fa"
+            },
+            {
+              "han": "你講毋使驚 𠊎就轉屋下",
+              "pinyin": "ngiˇ gong mˇ siiˋ giangˊ ngaiˇ qiu zonˋ vug haˊ",
+              "ai": "nghi gong m sii giang ngai qiu zon vuk ha"
+            }
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            {
+              "han": "唱一首山歌 送分故鄉",
+              "pinyin": "congˋ id suˋ sanˊ goˊ sungˋ bun guˋ hiongˊ",
+              "ai": "chong it su san go sung bun gu hiong"
+            },
+            {
+              "han": "桐花落个時節 𠊎會轉來",
+              "pinyin": "tung faˊ logˋ ge siid jied ngaiˇ voi zonˋ loiˇ",
+              "ai": "tung fa lok ge sit jiet ngai voi zon loi"
+            }
+          ]
+        }
+      ],
+      "rhyme_hints": [
+        "光 gongˊ",
+        "鄉 hiongˊ",
+        "香 hiongˊ",
+        "長 chongˇ"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "青春个尾班車",
+      "theme": "青春校園與告別",
+      "style": "City Pop 復古流行",
+      "language": "客華英三語混搭",
+      "bpm": 108,
+      "key": "F major",
+      "description": "青春校園與告別的「青春个尾班車」意象，將熟悉的客庄聲景寫成可唱的副歌。",
+      "music_tags": "Retro city pop, bright synth, nostalgic vocal",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            {
+              "han": "山城个風 吹過老街",
+              "pinyin": "sanˊ sang ge fungˊ choi go loˋ gie",
+              "ai": "san sang ge fung choi go lo gie"
+            },
+            {
+              "han": "亻厓兜个夢 還在發芽",
+              "pinyin": "ngaiˇ deu ge mungˋ han coi bod ngaˇ",
+              "ai": "ngai deu ge mung han coi bot nga"
+            }
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            {
+              "han": "月光照入 細細窗花",
+              "pinyin": "ngied gong jeu ngib se se congˊ faˊ",
+              "ai": "ngiet gong jeu ngip se se chong fa"
+            },
+            {
+              "han": "你講毋使驚 𠊎就轉屋下",
+              "pinyin": "ngiˇ gong mˇ siiˋ giangˊ ngaiˇ qiu zonˋ vug haˊ",
+              "ai": "nghi gong m sii giang ngai qiu zon vuk ha"
+            }
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            {
+              "han": "唱一首山歌 送分故鄉",
+              "pinyin": "congˋ id suˋ sanˊ goˊ sungˋ bun guˋ hiongˊ",
+              "ai": "chong it su san go sung bun gu hiong"
+            },
+            {
+              "han": "桐花落个時節 𠊎會轉來",
+              "pinyin": "tung faˊ logˋ ge siid jied ngaiˇ voi zonˋ loiˇ",
+              "ai": "tung fa lok ge sit jiet ngai voi zon loi"
+            }
+          ]
+        }
+      ],
+      "rhyme_hints": [
+        "光 gongˊ",
+        "鄉 hiongˊ",
+        "香 hiongˊ",
+        "長 chongˇ"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "大湖草莓季",
+      "theme": "家鄉記憶與地方風情",
+      "style": "Indie Rock",
+      "language": "客華雙語（客語副歌 + 華語主歌）",
+      "bpm": 124,
+      "key": "G major",
+      "description": "家鄉記憶與地方風情的「大湖草莓季」意象，將熟悉的客庄聲景寫成可唱的副歌。",
+      "music_tags": "Indie rock band, jangly guitars, energetic Hakka chorus",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            {
+              "han": "山城个風 吹過老街",
+              "pinyin": "sanˊ sang ge fungˊ choi go loˋ gie",
+              "ai": "san sang ge fung choi go lo gie"
+            },
+            {
+              "han": "亻厓兜个夢 還在發芽",
+              "pinyin": "ngaiˇ deu ge mungˋ han coi bod ngaˇ",
+              "ai": "ngai deu ge mung han coi bot nga"
+            }
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            {
+              "han": "月光照入 細細窗花",
+              "pinyin": "ngied gong jeu ngib se se congˊ faˊ",
+              "ai": "ngiet gong jeu ngip se se chong fa"
+            },
+            {
+              "han": "你講毋使驚 𠊎就轉屋下",
+              "pinyin": "ngiˇ gong mˇ siiˋ giangˊ ngaiˇ qiu zonˋ vug haˊ",
+              "ai": "nghi gong m sii giang ngai qiu zon vuk ha"
+            }
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            {
+              "han": "唱一首山歌 送分故鄉",
+              "pinyin": "congˋ id suˋ sanˊ goˊ sungˋ bun guˋ hiongˊ",
+              "ai": "chong it su san go sung bun gu hiong"
+            },
+            {
+              "han": "桐花落个時節 𠊎會轉來",
+              "pinyin": "tung faˊ logˋ ge siid jied ngaiˇ voi zonˋ loiˇ",
+              "ai": "tung fa lok ge sit jiet ngai voi zon loi"
+            }
+          ]
+        }
+      ],
+      "rhyme_hints": [
+        "光 gongˊ",
+        "鄉 hiongˊ",
+        "香 hiongˊ",
+        "長 chongˇ"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "阿婆个菜包",
+      "theme": "跨世代親情對話",
+      "style": "Lo-Fi 抒情民謠",
+      "language": "純客語",
+      "bpm": 82,
+      "key": "C major",
+      "description": "跨世代親情對話的「阿婆个菜包」意象，將熟悉的客庄聲景寫成可唱的副歌。",
+      "music_tags": "Warm folk, fingerstyle guitar, tender vocal",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            {
+              "han": "山城个風 吹過老街",
+              "pinyin": "sanˊ sang ge fungˊ choi go loˋ gie",
+              "ai": "san sang ge fung choi go lo gie"
+            },
+            {
+              "han": "亻厓兜个夢 還在發芽",
+              "pinyin": "ngaiˇ deu ge mungˋ han coi bod ngaˇ",
+              "ai": "ngai deu ge mung han coi bot nga"
+            }
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            {
+              "han": "月光照入 細細窗花",
+              "pinyin": "ngied gong jeu ngib se se congˊ faˊ",
+              "ai": "ngiet gong jeu ngip se se chong fa"
+            },
+            {
+              "han": "你講毋使驚 𠊎就轉屋下",
+              "pinyin": "ngiˇ gong mˇ siiˋ giangˊ ngaiˇ qiu zonˋ vug haˊ",
+              "ai": "nghi gong m sii giang ngai qiu zon vuk ha"
+            }
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            {
+              "han": "唱一首山歌 送分故鄉",
+              "pinyin": "congˋ id suˋ sanˊ goˊ sungˋ bun guˋ hiongˊ",
+              "ai": "chong it su san go sung bun gu hiong"
+            },
+            {
+              "han": "桐花落个時節 𠊎會轉來",
+              "pinyin": "tung faˊ logˋ ge siid jied ngaiˇ voi zonˋ loiˇ",
+              "ai": "tung fa lok ge sit jiet ngai voi zon loi"
+            }
+          ]
+        }
+      ],
+      "rhyme_hints": [
+        "光 gongˊ",
+        "鄉 hiongˊ",
+        "香 hiongˊ",
+        "長 chongˇ"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "嘴鼓王出任務",
+      "theme": "日常幽默與生活態度",
+      "style": "客語饒舌 (Hakka Hip-Hop / Boom Bap)",
+      "language": "客華英三語混搭",
+      "bpm": 98,
+      "key": "E minor",
+      "description": "日常幽默與生活態度的「嘴鼓王出任務」意象，將熟悉的客庄聲景寫成可唱的副歌。",
+      "music_tags": "Playful boom bap, crisp drums, witty rap",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            {
+              "han": "山城个風 吹過老街",
+              "pinyin": "sanˊ sang ge fungˊ choi go loˋ gie",
+              "ai": "san sang ge fung choi go lo gie"
+            },
+            {
+              "han": "亻厓兜个夢 還在發芽",
+              "pinyin": "ngaiˇ deu ge mungˋ han coi bod ngaˇ",
+              "ai": "ngai deu ge mung han coi bot nga"
+            }
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            {
+              "han": "月光照入 細細窗花",
+              "pinyin": "ngied gong jeu ngib se se congˊ faˊ",
+              "ai": "ngiet gong jeu ngip se se chong fa"
+            },
+            {
+              "han": "你講毋使驚 𠊎就轉屋下",
+              "pinyin": "ngiˇ gong mˇ siiˋ giangˊ ngaiˇ qiu zonˋ vug haˊ",
+              "ai": "nghi gong m sii giang ngai qiu zon vuk ha"
+            }
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            {
+              "han": "唱一首山歌 送分故鄉",
+              "pinyin": "congˋ id suˋ sanˊ goˊ sungˋ bun guˋ hiongˊ",
+              "ai": "chong it su san go sung bun gu hiong"
+            },
+            {
+              "han": "桐花落个時節 𠊎會轉來",
+              "pinyin": "tung faˊ logˋ ge siid jied ngaiˇ voi zonˋ loiˇ",
+              "ai": "tung fa lok ge sit jiet ngai voi zon loi"
+            }
+          ]
+        }
+      ],
+      "rhyme_hints": [
+        "光 gongˊ",
+        "鄉 hiongˊ",
+        "香 hiongˊ",
+        "長 chongˇ"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "夜市个霓虹",
+      "theme": "都市漂泊與深夜獨白",
+      "style": "Afro Drill / Trap",
+      "language": "客華英三語混搭",
+      "bpm": 136,
+      "key": "C# minor",
+      "description": "都市漂泊與深夜獨白的「夜市个霓虹」意象，將熟悉的客庄聲景寫成可唱的副歌。",
+      "music_tags": "Afro drill, deep 808, atmospheric synth",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            {
+              "han": "山城个風 吹過老街",
+              "pinyin": "sanˊ sang ge fungˊ choi go loˋ gie",
+              "ai": "san sang ge fung choi go lo gie"
+            },
+            {
+              "han": "亻厓兜个夢 還在發芽",
+              "pinyin": "ngaiˇ deu ge mungˋ han coi bod ngaˇ",
+              "ai": "ngai deu ge mung han coi bot nga"
+            }
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            {
+              "han": "月光照入 細細窗花",
+              "pinyin": "ngied gong jeu ngib se se congˊ faˊ",
+              "ai": "ngiet gong jeu ngip se se chong fa"
+            },
+            {
+              "han": "你講毋使驚 𠊎就轉屋下",
+              "pinyin": "ngiˇ gong mˇ siiˋ giangˊ ngaiˇ qiu zonˋ vug haˊ",
+              "ai": "nghi gong m sii giang ngai qiu zon vuk ha"
+            }
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            {
+              "han": "唱一首山歌 送分故鄉",
+              "pinyin": "congˋ id suˋ sanˊ goˊ sungˋ bun guˋ hiongˊ",
+              "ai": "chong it su san go sung bun gu hiong"
+            },
+            {
+              "han": "桐花落个時節 𠊎會轉來",
+              "pinyin": "tung faˊ logˋ ge siid jied ngaiˇ voi zonˋ loiˇ",
+              "ai": "tung fa lok ge sit jiet ngai voi zon loi"
+            }
+          ]
+        }
+      ],
+      "rhyme_hints": [
+        "光 gongˊ",
+        "鄉 hiongˊ",
+        "香 hiongˊ",
+        "長 chongˇ"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "桐花个信",
+      "theme": "家鄉記憶與地方風情",
+      "style": "Indie Rock",
+      "language": "純客語",
+      "bpm": 116,
+      "key": "A major",
+      "description": "家鄉記憶與地方風情的「桐花个信」意象，將熟悉的客庄聲景寫成可唱的副歌。",
+      "music_tags": "Emotional indie rock, warm electric guitar solo",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            {
+              "han": "山城个風 吹過老街",
+              "pinyin": "sanˊ sang ge fungˊ choi go loˋ gie",
+              "ai": "san sang ge fung choi go lo gie"
+            },
+            {
+              "han": "亻厓兜个夢 還在發芽",
+              "pinyin": "ngaiˇ deu ge mungˋ han coi bod ngaˇ",
+              "ai": "ngai deu ge mung han coi bot nga"
+            }
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            {
+              "han": "月光照入 細細窗花",
+              "pinyin": "ngied gong jeu ngib se se congˊ faˊ",
+              "ai": "ngiet gong jeu ngip se se chong fa"
+            },
+            {
+              "han": "你講毋使驚 𠊎就轉屋下",
+              "pinyin": "ngiˇ gong mˇ siiˋ giangˊ ngaiˇ qiu zonˋ vug haˊ",
+              "ai": "nghi gong m sii giang ngai qiu zon vuk ha"
+            }
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            {
+              "han": "唱一首山歌 送分故鄉",
+              "pinyin": "congˋ id suˋ sanˊ goˊ sungˋ bun guˋ hiongˊ",
+              "ai": "chong it su san go sung bun gu hiong"
+            },
+            {
+              "han": "桐花落个時節 𠊎會轉來",
+              "pinyin": "tung faˊ logˋ ge siid jied ngaiˇ voi zonˋ loiˇ",
+              "ai": "tung fa lok ge sit jiet ngai voi zon loi"
+            }
+          ]
+        }
+      ],
+      "rhyme_hints": [
+        "光 gongˊ",
+        "鄉 hiongˊ",
+        "香 hiongˊ",
+        "長 chongˇ"
+      ]
+    }
+  ],
+  "themes": [
+    "家鄉記憶與地方風情",
+    "都市漂泊與深夜獨白",
+    "青春校園與告別",
+    "跨世代親情對話",
+    "日常幽默與生活態度"
+  ],
+  "styles": [
+    "客語饒舌 (Hakka Hip-Hop / Boom Bap)",
+    "Lo-Fi 抒情民謠",
+    "City Pop 復古流行",
+    "Indie Rock",
+    "Afro Drill / Trap"
+  ],
+  "languages": [
+    "客華雙語（客語副歌 + 華語主歌）",
+    "純客語",
+    "客華英三語混搭"
+  ]
+}
